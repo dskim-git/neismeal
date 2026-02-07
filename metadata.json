@@ -1,0 +1,5 @@
+{
+  "name": "NEIS 학교 급식 조회",
+  "description": "교육공공데이터포털(NEIS) 오픈 API를 활용하여 전국의 학교 급식 정보를 날짜별로 간편하게 확인할 수 있는 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
